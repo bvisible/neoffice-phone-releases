@@ -2,6 +2,8 @@
   "phone": {
     "version": "3.17.3+fa45c999",
     "url": "https://github.com/bvisible/neoffice-phone-releases/releases/download/v3.17.3+fa45c999/neoffice-phone-3.17.3+fa45c999.zip",
-    "sha256": "be5036a59df027e34031567475aa85da6b776cde049f270595feb45e3901b5fc"
+    "sha256": "be5036a59df027e34031567475aa85da6b776cde049f270595feb45e3901b5fc",
+    "signedAt": "2026-12-29T08:43:33Z",
+    "signature": "obLl4cM8YukndFXOZoNFYs6Ppxi6lPZJJ3SAsABxHHZi6eyRoNMDAoiKCIEmJDx58/ryDT3LRmUs+8HjVarYBw=="
   }
 }
